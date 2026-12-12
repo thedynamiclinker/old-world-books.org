@@ -18,16 +18,61 @@
     </nav>
   </header>
   <main class="shell" id="main">
-    <section class="hero" aria-labelledby="head">
-      <div><h1 id="head">Read Gilgamesh.</h1><p class="intro">The books we inherited, in new editions. Follow a passage back to its source. Take a copy and try your own reading.</p></div>
-      <img src="mark.png" alt="" width="460" height="460">
+    <section class="hero" id="gilgamesh" aria-labelledby="head">
+      <div>
+        <h1 id="head">Read Gilgamesh.</h1>
+        <p class="intro">The books we inherited, in new editions. Follow a passage back to its source. Take a copy and try your own reading.</p>
+        <div class="actions">
+          <a class="primary" href="https://github.com/old-world-books/gilgamesh/blob/master/editions/gilgamesh.pdf">Read the PDF</a>
+          <a href="https://github.com/old-world-books/gilgamesh">Source and build</a>
+        </div>
+      </div>
+      <a class="cover" href="https://github.com/old-world-books/gilgamesh/blob/master/editions/gilgamesh.pdf" aria-label="Read the Gilgamesh edition">
+        <img src="assets/gilgamesh-cover.webp" alt="Gilgamesh cover, with the Logos Demos mark" width="910" height="1300">
+      </a>
     </section>
-    <section aria-labelledby="projects">
+    <section class="inside" aria-labelledby="hello-world">
+      <div class="inside-heading">
+        <h2 id="hello-world">Hello World</h2>
+        <blockquote>Hi there,<br>Welcome to Earth.<br>It’s fucked up here but it’s also really beautiful and fun.</blockquote>
+      </div>
+      <div class="leaves">
+        <figure>
+          <a href="assets/gilgamesh-hello-world.webp"><img src="assets/gilgamesh-hello-world.webp" width="910" height="1300" alt="Hello World, the opening of the Gilgamesh preface, with a map of Sumer" loading="lazy"></a>
+          <figcaption>From the preface</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/gilgamesh-dog-joke.webp"><img src="assets/gilgamesh-dog-joke.webp" width="910" height="1300" alt="The Sumerian dog walks into a bar, from the Gilgamesh preface" loading="lazy"></a>
+          <figcaption>A Sumerian dog walks into a bar</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/gilgamesh-tablet-one.webp"><img src="assets/gilgamesh-tablet-one.webp" width="910" height="1300" alt="Gilgamesh Tablet I in cuneiform with sign readings, Andrew George’s translation and commentary" loading="lazy"></a>
+          <figcaption>Tablet I, sign by sign</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="collection" aria-labelledby="projects">
       <h2 id="projects">From the collection</h2>
+      <div class="editions">
+        <article>
+          <a href="https://github.com/old-world-books/babylon/blob/master/editions/enuma-elish.pdf" aria-label="Read the Enuma Elish edition"><img src="assets/enuma-elish-cover.webp" width="910" height="1300" alt="Enuma Elish cover" loading="lazy"></a>
+          <div>
+            <h3>Enuma Elish</h3>
+            <p>When on high no word was used for heaven.</p>
+            <a href="https://github.com/old-world-books/babylon/blob/master/editions/enuma-elish.pdf">Read the PDF</a>
+          </div>
+        </article>
+        <article>
+          <a href="https://github.com/old-world-books/dream" aria-label="Explore Dream of the Red Chamber"><img src="assets/dream-cover.webp" width="910" height="1300" alt="Dream of the Red Chamber cover" loading="lazy"></a>
+          <div>
+            <h3>Dream of the Red Chamber</h3>
+            <p>Joly’s English sits beside the Chinese in chapters 1–56.</p>
+            <a href="assets/dream-opening.webp">Preview chapter one</a> · <a href="https://github.com/old-world-books/dream">Source</a>
+          </div>
+        </article>
+      </div>
       <ul class="project-list" role="list">
-          <li><a href="https://github.com/old-world-books/gilgamesh"><h3>Gilgamesh</h3><p>An interlinear edition with cuneiform evidence and Andrew George’s translation.</p></a></li>
           <li><a href="https://github.com/old-world-books/babylon"><h3>Babylon</h3><p>Gilgamesh and Enuma Elish.</p></a></li>
-          <li><a href="https://github.com/old-world-books/dream"><h3>Dream of the Red Chamber</h3><p>Joly’s English sits beside the Chinese in chapters 1–56.</p></a></li>
           <li><a href="https://github.com/old-world-books/china"><h3>China</h3><p>Classical Chinese reading editions.</p></a></li>
           <li><a href="https://github.com/old-world-books/greece"><h3>Greece</h3><p>Read the Iliad and Odyssey in polytonic Greek and English.</p></a></li>
           <li><a href="https://github.com/old-world-books/rome"><h3>Rome</h3><p>The Aeneid and its reading sources.</p></a></li>
@@ -35,7 +80,6 @@
           <li><a href="https://github.com/old-world-books/england"><h3>England</h3><p>Read Beowulf.</p></a></li>
       </ul>
     </section>
-    
   </main>
   <footer class="shell site-footer" id="repositories">
     <a href="https://github.com/old-world-books">Projects on GitHub</a>
