@@ -4,8 +4,10 @@ Feature the reading editions and their source. Use the books themselves for
 previews. Keep a download or build link beside each featured book.
 Feature Hello World, Gilgamesh, and Enuma Elish in that order on the homepage.
 Link the Hello World banner straight to `/hello-world/#sumerian-dog-joke`.
-The Enuma Elish banner links to the reading edition, and its feature links to
-`https://old-world-code.org/#rubberhose` for the poem's appearance in code.
+Use the same banner layout for Gilgamesh and Enuma Elish, with the full
+cover beside the title and subtitle. Each banner links to its reading
+edition. The Enuma Elish feature links to `https://old-world-code.org/#rubberhose`
+for the poem's appearance in code.
 
 Keep the full Hello World preface readable as HTML at `/hello-world/`. Its
 source is `old-world-books/gilgamesh`'s `source/gilgamesh/gilgamesh/preface.tex`.
