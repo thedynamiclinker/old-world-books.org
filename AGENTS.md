@@ -2,6 +2,8 @@
 
 Feature the reading editions and their source. Use the books themselves for
 previews. Keep a download or build link beside each featured book.
+Keep the Gilgamesh previews with its feature. The Enuma Elish feature links
+to `https://old-world-code.org/#rubberhose` for the poem's appearance in code.
 
 The Gilgamesh previews come from the reading edition at
 `old-world-books/gilgamesh/editions/gilgamesh.pdf`. The cover is PDF page 1,

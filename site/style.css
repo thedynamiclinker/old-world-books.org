@@ -29,7 +29,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .lead { padding-block: clamp(2.5rem, 6vw, 5.5rem) clamp(1.25rem, 3vw, 2.25rem); border-bottom: 1px solid #75412455; }
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(9rem, 16rem); align-items: center; gap: clamp(1.5rem, 6vw, 6rem); padding-block: clamp(1.5rem, 4vw, 3.5rem); }
 .cover { display: block; max-width: 100%; justify-self: center; }
-.cover img, .editions img { box-shadow: .3rem .55rem 1rem #3d281329; }
+.cover img, .edition img { box-shadow: .3rem .55rem 1rem #3d281329; }
 h1, h2, h3, p, figure { margin: 0; }
 h1, h2, h3 { font: 400 1.65rem/1.02 "Instrument Serif", Georgia, serif; }
 h1 { font-size: clamp(3.75rem, 9vw, 8rem); letter-spacing: -.03em; text-wrap: balance; }
@@ -53,16 +53,15 @@ blockquote { margin: 0; font-size: clamp(1.04rem, 2vw, 1.3rem); }
 .leaves { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.8rem, 3vw, 2rem); }
 .leaves a { display: block; border: 1px solid #75412455; }
 .leaves img { width: 100%; }
-.collection { margin-top: clamp(2rem, 5vw, 4rem); }
-.editions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 2rem; margin-block: 1.5rem 2rem; }
-.editions article { display: grid; grid-template-columns: clamp(4rem, 10vw, 7.5rem) minmax(0, 1fr); align-items: center; gap: 1rem; }
-.editions p { margin-block: .4rem .6rem; }
+.collection { padding-top: clamp(1.2rem, 4vw, 3rem); border-top: 1px solid #75412455; }
+.edition { display: grid; grid-template-columns: clamp(4rem, 10vw, 7.5rem) minmax(0, 1fr); align-items: center; gap: 1rem; max-width: 34rem; margin-block: 1.5rem 2rem; }
+.edition p { margin-block: .4rem .6rem; }
 figcaption { margin-top: .5rem; font-size: .89rem; }
 .site-footer { margin-top: clamp(2rem, 5vw, 4rem); border-top: 1px solid var(--accent); color: var(--accent); }
 @media (max-width: 34rem) {
   .hero { grid-template-columns: minmax(0, 1fr); gap: 1.15rem; }
   .cover { width: min(70%, 13rem); justify-self: start; }
-  .leaves, .editions { grid-template-columns: minmax(0, 1fr); }
+  .leaves { grid-template-columns: minmax(0, 1fr); }
   .leaves figure { max-width: 24rem; }
   .project-list article, .project-list a { grid-template-columns: minmax(0, 1fr); }
 }
