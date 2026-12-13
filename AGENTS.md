@@ -2,22 +2,26 @@
 
 Feature the reading editions and their source. Use the books themselves for
 previews. Keep a download or build link beside each featured book.
-Keep the homepage brief, with the first book, first creation story, and
-first joke in that order. The Enuma Elish feature links to
+Feature Hello World, Gilgamesh, and Enuma Elish in that order on the homepage.
+Link the Hello World banner straight to `/hello-world/#sumerian-dog-joke`.
+The Enuma Elish banner links to the reading edition, and its feature links to
 `https://old-world-code.org/#rubberhose` for the poem's appearance in code.
 
 Keep the full Hello World preface readable as HTML at `/hello-world/`. Its
 source is `old-world-books/gilgamesh`'s `source/gilgamesh/gilgamesh/preface.tex`.
 The web version ends with the new-world invitation to The Dynamic Linker.
 The figures come from the sibling `preface/images/` directory and retain
-their source order. Keep the
-printed pages available below the web text and the School link next to the
-original `munus` figure. `reading-links.js` forwards the homepage's three
-old reading anchors to the corresponding places in the preface.
+their source order. Keep the printed pages available below the web text
+and the School link next to the original `munus` figure. Link “Not
+surprising” in the homepage joke to that figure. `reading-links.js`
+forwards the homepage's three old reading anchors to the corresponding
+places in the preface.
 
-`/editions/` explains Logos Demos and The Old Books. The paired English
-and Paleo-Hebrew quote follows the creation passage in Genesis 2:7 as set
-in `the-book-of-we/we-the-nameless`'s `01-genesis/02.tex`. Keep it as text and
+`/editions/` explains Logos Demos and The Old Books under “Old books 𒀭  New
+versions.” The title uses a Noto Sans Cuneiform subset from Gilgamesh’s
+`bin/fonts/` with its license. The paired English and Paleo-Hebrew quote
+follows the creation passage in Genesis 2:7 as set in
+`the-book-of-we/we-the-nameless`'s `01-genesis/02.tex`. Keep it as text and
 use the same Babel Phoenician font with its license.
 
 The Gilgamesh previews come from the reading edition at

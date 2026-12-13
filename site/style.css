@@ -15,6 +15,12 @@
   src: url("fonts/babel-paleo-hebrew-phoenician.ttf") format("truetype");
   font-display: swap;
 }
+@font-face {
+  font-family: "Noto Sans Cuneiform";
+  src: url("fonts/noto-sans-cuneiform.woff2") format("woff2");
+  unicode-range: U+1202D;
+  font-display: swap;
+}
 :root {
   color: #28231f;
   background-color: var(--page);
@@ -36,6 +42,17 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .hero + .hero { border-top: 1px solid #75412455; }
 .cover { display: block; max-width: 100%; justify-self: center; }
 .cover img { box-shadow: .3rem .55rem 1rem #3d281329; }
+.banner-feature { display: block; }
+.book-banner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); background: var(--accent); color: #fff; text-decoration: none; }
+.banner-art { position: relative; overflow: hidden; }
+.banner-art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.dog-joke-art img { object-position: center 54%; }
+.enuma-elish-art img { object-position: center 41%; }
+.banner-copy { padding: clamp(.85rem, 3.2vw, 2.2rem); }
+.banner-copy p { max-width: 50ch; margin-top: .55rem; font-size: clamp(.94rem, 1.8vw, 1.1rem); }
+.banner-note { margin-top: 1rem; max-width: 73ch; }
+.book-banner:hover h2 { text-decoration: underline; }
+.book-banner:focus-visible { outline-color: var(--accent); }
 h1, h2, h3, p, figure { margin: 0; }
 h1, h2, h3 { font: 400 1.65rem/1.02 "Instrument Serif", Georgia, serif; }
 h1 { font-size: clamp(3.75rem, 9vw, 8rem); letter-spacing: -.03em; text-wrap: balance; }
@@ -66,6 +83,8 @@ h3 { font-size: clamp(1.65rem, 2.55vw, 2.7rem); }
 .leaves img { width: 100%; }
 .image-credits { padding-inline-start: 1.2rem; margin: 1.1rem 0 0; font-size: .85rem; }
 .book-links { border-top: 1px solid #75412455; padding-top: clamp(1.2rem, 4vw, 2rem); }
+.editions-label { white-space: pre-wrap; }
+.cuneiform-mark { font-family: "Noto Sans Cuneiform", serif; font-size: .75em; }
 .catalog-links { display: flex; flex-wrap: wrap; gap: .5rem 1.1rem; margin: 1.2rem 0 0; padding: 0; list-style: none; }
 .edition-guide { max-width: 49rem; margin-inline: auto; }
 .edition-guide h1 { font-size: clamp(3.25rem, 8vw, 6.5rem); }

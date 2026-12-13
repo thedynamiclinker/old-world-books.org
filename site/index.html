@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="The classics your classics were talking about.">
   <link rel="icon" href="mark.png" type="image/png">
-  <link rel="stylesheet" href="style.css?v=the-firsts">
+  <link rel="stylesheet" href="style.css?v=book-banners">
   <title>Old World Books</title>
   <script src="reading-links.js" defer></script>
 </head>
@@ -23,6 +23,16 @@
       <h1>Bigger than Shakespeare.</h1>
       <p class="intro">The classics your classics were talking about.</p>
     </header>
+    <section class="hero banner-feature" id="first-joke" aria-labelledby="sumerian-dog-joke">
+      <a class="book-banner" id="hello-world" href="hello-world/#sumerian-dog-joke" aria-labelledby="sumerian-dog-joke" aria-describedby="hello-world-description">
+        <div class="banner-art dog-joke-art"><img src="assets/gilgamesh-dog-joke.webp" alt="" width="910" height="1300"></div>
+        <div class="banner-copy">
+          <h2 id="sumerian-dog-joke">Hello World</h2>
+          <p id="hello-world-description">Hi there. Welcome to Earth. It's fucked up here but it's also really beautiful and fun.</p>
+        </div>
+      </a>
+      <p class="banner-note">A Sumerian dog walks into a bar. No one can agree what the joke was about, but they think it was probably something about sex. <a href="hello-world/#munus">Not surprising</a></p>
+    </section>
     <section class="hero" id="gilgamesh" aria-labelledby="gilgamesh-title">
       <div>
         <h2 id="gilgamesh-title">Our species' first book.</h2>
@@ -37,34 +47,21 @@
         <img src="assets/gilgamesh-cover.webp" alt="Gilgamesh cover, with the Logos Demos mark" width="910" height="1300">
       </a>
     </section>
-    <section class="hero" id="enuma-elish" aria-labelledby="enuma-elish-title">
-      <div>
-        <h2 id="enuma-elish-title">Our species' first creation story.</h2>
-        <p class="intro"><a href="https://old-world-code.org/#rubberhose">But why did Julian Assange put a copy in his source code?</a></p>
-        <div class="actions">
-          <a class="primary" href="https://github.com/old-world-books/babylon/blob/master/editions/enuma-elish.pdf">Read Enuma Elish</a>
-          <a href="https://github.com/old-world-books/babylon">Source and build</a>
+    <section class="hero banner-feature" id="enuma-elish" aria-labelledby="enuma-elish-title">
+      <a class="book-banner" href="https://github.com/old-world-books/babylon/blob/master/editions/enuma-elish.pdf" aria-labelledby="enuma-elish-title" aria-describedby="enuma-elish-description">
+        <div class="banner-art enuma-elish-art"><img src="assets/enuma-elish-cover.webp" alt="" width="910" height="1300" loading="lazy"></div>
+        <div class="banner-copy">
+          <h2 id="enuma-elish-title">Enuma Elish</h2>
+          <p id="enuma-elish-description">Our species' first creation story.</p>
         </div>
-      </div>
-      <a class="cover" href="https://github.com/old-world-books/babylon/blob/master/editions/enuma-elish.pdf" aria-label="Read the Enuma Elish edition">
-        <img src="assets/enuma-elish-cover.webp" width="910" height="1300" alt="Enuma Elish cover" loading="lazy">
       </a>
-    </section>
-    <section class="hero" id="first-joke" aria-labelledby="sumerian-dog-joke">
-      <div>
-        <h2 id="sumerian-dog-joke">Our species' first joke.</h2>
-        <p class="intro">A Sumerian dog walks into a bar. No one can agree what the joke was about, but they think it was probably something about sex.</p>
-        <div class="actions">
-          <a class="primary" id="hello-world" href="hello-world/">Come inside.</a>
-          <a id="munus" href="hello-world/#munus">See the <i lang="sux-Latn">munus</i> sign</a>
-        </div>
+      <div class="actions">
+        <a href="https://old-world-code.org/#rubberhose">But why did Julian Assange put a copy in his source code?</a>
+        <a href="https://github.com/old-world-books/babylon">Source and build</a>
       </div>
-      <a class="cover" href="hello-world/#sumerian-dog-joke" aria-label="Read the Sumerian dog joke">
-        <img src="assets/gilgamesh-dog-joke.webp" alt="The Sumerian dog joke on a page from Hello World" width="910" height="1300" loading="lazy">
-      </a>
     </section>
     <nav class="book-links" id="projects" aria-label="More Old World Books">
-      <a class="primary" href="editions/">Our versions of the old books, for you.</a>
+      <a class="primary editions-label" href="editions/">Old books <span class="cuneiform-mark" lang="sux-Xsux">𒀭</span>  New versions</a>
       <ul class="catalog-links" role="list">
         <li><a href="https://github.com/old-world-books/babylon">Babylon</a></li>
         <li><a href="https://github.com/old-world-books/dream">Dream of the Red Chamber</a></li>
