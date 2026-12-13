@@ -15,9 +15,10 @@ context” above the compact Sumerian dog joke link. In the link put
 Joke.” Use the tavern illustration from
 `assets/hello-world/sumerian-dog-joke-16.jpg`. Link the card to the start
 of Hello World at `/hello-world/`. Keep the Gilgamesh and Enuma Elish
-banners larger and link both to their reading editions.
-The Enuma Elish feature links to
-`https://old-world-code.org/#rubberhose` for the poem's appearance in code.
+banners larger and link both to their reading editions. Under Gilgamesh,
+use “PDF” and “Source.” Under Enuma Elish, use “Julian Assange did what?”
+and “Source.” The Assange link goes to `https://old-world-code.org/#rubberhose`.
+List the geographic collections in the catalog below the features.
 
 Keep the full Hello World preface readable as HTML at `/hello-world/`. Its
 source is `old-world-books/gilgamesh`'s `source/gilgamesh/gilgamesh/preface.tex`.
