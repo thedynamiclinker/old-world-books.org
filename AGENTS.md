@@ -24,8 +24,11 @@ Keep the full Hello World preface readable as HTML at `/hello-world/`. Its
 source is `old-world-books/gilgamesh`'s `source/gilgamesh/gilgamesh/preface.tex`.
 The web version ends with the new-world invitation to The Dynamic Linker.
 The figures come from the sibling `preface/images/` directory and retain
-their source order. Keep the printed pages available below the web text
-and the School link next to the original `munus` figure. `reading-links.js`
+their source order. Restore the visually driven dog-joke screenshots
+(`04`, `10`, `22`, `29`, and `15` in the preface’s order) with readable
+transcripts. Keep text-only posts as text. Keep the printed pages below
+the web text and the School link next to the original `munus` figure.
+`reading-links.js`
 forwards the homepage's three old reading anchors to the corresponding
 places in the preface.
 

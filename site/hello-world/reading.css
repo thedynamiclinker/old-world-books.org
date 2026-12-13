@@ -31,3 +31,17 @@
 }
 
 .reading .human-quote figcaption { color: var(--accent); }
+
+.reading .meme-transcript {
+  margin-top: .5rem;
+  font-size: .89em;
+}
+
+.meme-transcript summary {
+  width: fit-content;
+  padding-block: .15rem;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.meme-transcript blockquote { padding-top: .5rem; }
