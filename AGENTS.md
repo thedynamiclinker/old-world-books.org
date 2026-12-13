@@ -30,29 +30,16 @@ transcripts. Let `04` fill the reading column and put its words in the
 alt text. Keep text-only posts as text. In the web coda, put
 `assets/hello-world/like-sumer-many-things-are-now-lost.png` immediately
 after the two lines about what was lost. Let the “Ozymandias” excerpt
-and inline requiem link to `/astounding/` wrap naturally in the caption.
-Keep “Spread Sheetmusic” to the quoted “Astounding” heading in
-Instrument Serif Italic, the video, and its note. The web encode at
-`site/img/astounding.mp4` comes from Root's `img/astounding.mp4`. Keep the
-audio track and fit the MP4 under Cloudflare's 25 MiB static asset limit.
+and inline requiem link to `https://thedynamiclinker.com/astounding` wrap
+naturally in the caption. The hub owns the requiem page and video. Keep
+the former Old World Books URLs as redirects in `site/_redirects`.
 Show the printed pages below the web text without captions or a credits panel.
 Keep the School link next to the original `munus` figure.
 
-Rebuild the video from the Root workspace with:
-
-```sh
-ffmpeg -i img/astounding.mp4 -map 0:v:0 -map 0:a:0 -c:v libx264 \
-  -preset fast -threads 4 -crf 21 -maxrate 1400k -bufsize 2800k \
-  -c:a copy -movflags +faststart \
-  src/thedynamiclinker/old-world-books.org/site/img/astounding.mp4
-```
-
 Publish the `get-root websites` export with `wrangler.jsonc` and
 `wrangler versions upload --assets <export-directory>`, then deploy that
-version. The Worker serves byte ranges for the MP4 so Safari can play it.
-`reading-links.js`
-forwards the homepage's three old reading anchors to the corresponding
-places in the preface.
+version. `reading-links.js` forwards the homepage's three old reading anchors
+to the corresponding places in the preface.
 
 `/editions/` explains Logos Demos and The Old Books under “Old books 𒀭  New
 versions.” The title uses a Noto Sans Cuneiform subset from Gilgamesh’s
