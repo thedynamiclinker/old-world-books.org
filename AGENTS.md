@@ -26,11 +26,25 @@ The web version ends with the new-world invitation to The Dynamic Linker.
 The figures come from the sibling `preface/images/` directory and retain
 their source order. Restore the visually driven dog-joke screenshots
 (`04`, `10`, `22`, `29`, and `15` in the preface’s order) with readable
-transcripts. Keep text-only posts as text. In the web coda, put
+transcripts. Let `04` fill the reading column and put its words in the
+alt text. Keep text-only posts as text. In the web coda, put
 `assets/hello-world/like-sumer-many-things-are-now-lost.png` immediately
-after the two lines about what was lost, with Jason's caption. Keep the
-printed pages below the web text and the School link next to the original
-`munus` figure.
+after the two lines about what was lost. Set the three lines from
+“Ozymandias” beneath it, followed by the requiem link to `/astounding/`.
+Keep “Spread Sheetmusic” to the video and its note. The web encode at
+`site/img/astounding.mp4` comes from Root's `img/astounding.mp4`. Keep the
+audio track and fit the MP4 under Cloudflare's 25 MiB static asset limit.
+Show the printed pages below the web text without captions or a credits panel.
+Keep the School link next to the original `munus` figure.
+
+Rebuild the video from the Root workspace with:
+
+```sh
+ffmpeg -i img/astounding.mp4 -map 0:v:0 -map 0:a:0 -c:v libx264 \
+  -preset fast -threads 4 -crf 21 -maxrate 1400k -bufsize 2800k \
+  -c:a copy -movflags +faststart \
+  src/thedynamiclinker/old-world-books.org/site/img/astounding.mp4
+```
 `reading-links.js`
 forwards the homepage's three old reading anchors to the corresponding
 places in the preface.

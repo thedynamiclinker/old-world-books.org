@@ -120,14 +120,9 @@ h3 { font-size: clamp(1.65rem, 2.55vw, 2.7rem); }
 .reading-aside { margin-block: 1.75rem; font-size: .9em; }
 .dog-joke { padding-block-start: 1.5rem; border-top: 1px solid #75412455; }
 .dog-joke blockquote { margin: 1rem 0; padding-inline-start: 1rem; border-inline-start: 2px solid var(--accent); }
-.print-edition { margin-top: clamp(1.5rem, 4vw, 2.6rem); padding-top: 1rem; border-top: 1px solid #75412455; }
-.print-edition summary { width: fit-content; cursor: pointer; color: var(--accent); text-underline-offset: .2em; }
-.print-edition summary:hover { text-decoration: underline; }
-.leaves { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.8rem, 3vw, 2rem); }
-.print-edition .leaves { margin-top: 1rem; }
+.leaves { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.8rem, 3vw, 2rem); margin-top: clamp(1.5rem, 4vw, 2.6rem); }
 .leaves a { display: block; border: 1px solid #75412455; }
 .leaves img { width: 100%; }
-.image-credits { padding-inline-start: 1.2rem; margin: 1.1rem 0 0; font-size: .85rem; }
 .book-links { border-top: 1px solid #75412455; padding-top: clamp(1.2rem, 4vw, 2rem); }
 .editions-label { white-space: pre-wrap; }
 .cuneiform-mark { font-family: "Noto Sans Cuneiform", serif; font-size: .75em; }
@@ -158,5 +153,5 @@ figcaption { margin-top: .5rem; font-size: .89rem; }
 .site-footer { margin-top: clamp(2rem, 5vw, 4rem); border-top: 1px solid var(--accent); color: var(--accent); }
 @media (max-width: 34rem) {
   .leaves { grid-template-columns: minmax(0, 1fr); }
-  .leaves figure { max-width: 24rem; }
+  .leaves a { width: min(100%, 24rem); margin-inline: auto; }
 }

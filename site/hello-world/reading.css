@@ -13,9 +13,11 @@
   color: var(--accent);
 }
 
-.reading [id], .print-edition[id] { scroll-margin-top: 1rem; }
+.reading [id], .leaves[id] { scroll-margin-top: 1rem; }
+.reading #munus { max-width: 30rem; }
 .reading .reading-object { max-width: min(16rem, 75%); margin-inline: auto; }
 .reading .dog-joke { margin-top: 2rem; }
+.reading .requiem-link { width: fit-content; margin-top: .6rem; color: var(--accent); }
 
 .reading blockquote { margin: 0; }
 .reading .story-quote, .reading .human-quote {
