@@ -2,13 +2,16 @@
 
 Feature the reading editions and their source. Use the books themselves for
 previews. Keep a download or build link beside each featured book.
-Lead the homepage with Gilgamesh and Enuma Elish. Put “Our species' first
-book,” “Our species' first creation story,” and “Our species' first joke” in
-the large banner headings. Use Gilgamesh, Enuma Elish, and Hello World as
-the smaller titles below them. Put the joke after the book catalog at the bottom of the main content and link it
-straight to `/hello-world/#sumerian-dog-joke`. Use the same banner layout
-with the full cover or page beside the title. Each book banner links to its
-reading edition. The Enuma Elish feature links to
+Open with a quiet “Why care about such old stuff?” tile before the
+Gilgamesh and Enuma Elish features. Answer “Good question.” Use “A bit of
+context” above the compact Sumerian dog joke link. In the link put
+“Humans have always been the same.” above “Example: Our Species’ First
+Joke.” Keep a separate link to the top of Hello World. Use its tavern
+illustration from
+`assets/hello-world/sumerian-dog-joke-16.jpg`. The joke bar links straight
+to `/hello-world/#sumerian-dog-joke`. Keep the Gilgamesh and Enuma Elish
+banners larger and link both to their reading editions.
+The Enuma Elish feature links to
 `https://old-world-code.org/#rubberhose` for the poem's appearance in code.
 
 Keep the full Hello World preface readable as HTML at `/hello-world/`. Its
