@@ -26,8 +26,10 @@ follows the creation passage in Genesis 2:7 as set in
 `the-book-of-we/we-the-nameless`'s `01-genesis/02.tex`. Keep it as text and
 use the same Babel Phoenician font with its license.
 
-The Gilgamesh previews come from the reading edition at
-`old-world-books/gilgamesh/editions/gilgamesh.pdf`. The cover is PDF page 1,
+Use page 1 of `old-world-books/babylon/editions/gilgamesh.pdf` for the
+homepage's `gilgamesh-old-books-cover.webp`. The hub uses the Logos Demos
+cover in `gilgamesh-cover.webp`, from page 1 of
+`old-world-books/gilgamesh/editions/gilgamesh.pdf`. In that same PDF,
 Hello World is page 6, the Sumerian dog joke is page 9, and Tablet I begins
 on page 23. Find the passages again if a new edition moves them.
 `old-world-books/babylon/editions/enuma-elish.pdf` supplies its cover.
