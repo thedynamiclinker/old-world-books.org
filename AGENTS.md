@@ -45,6 +45,10 @@ ffmpeg -i img/astounding.mp4 -map 0:v:0 -map 0:a:0 -c:v libx264 \
   -c:a copy -movflags +faststart \
   src/thedynamiclinker/old-world-books.org/site/img/astounding.mp4
 ```
+
+Publish the `get-root websites` export with `wrangler.jsonc` and
+`wrangler versions upload --assets <export-directory>`, then deploy that
+version. The Worker serves byte ranges for the MP4 so Safari can play it.
 `reading-links.js`
 forwards the homepage's three old reading anchors to the corresponding
 places in the preface.
