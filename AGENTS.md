@@ -29,8 +29,8 @@ their source order. Restore the visually driven dog-joke screenshots
 transcripts. Let `04` fill the reading column and put its words in the
 alt text. Keep text-only posts as text. In the web coda, put
 `assets/hello-world/like-sumer-many-things-are-now-lost.png` immediately
-after the two lines about what was lost. Let the “Ozymandias” excerpt
-and requiem line wrap naturally in the caption. Link only “(Sheet Music)”
+after the two lines about what was lost. Set the “Ozymandias” excerpt in
+italics and let it wrap naturally with the requiem line. Link only “(Sheet Music)”
 to `https://thedynamiclinker.com/astounding`. The hub owns the requiem page
 and video. Keep the former Old World Books URLs as redirects in `site/_redirects`.
 Show the printed pages below the web text without captions or a credits panel.
