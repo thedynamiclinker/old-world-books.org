@@ -29,8 +29,8 @@ their source order. Restore the visually driven dog-joke screenshots
 transcripts. Let `04` fill the reading column and put its words in the
 alt text. Keep text-only posts as text. In the web coda, put
 `assets/hello-world/like-sumer-many-things-are-now-lost.png` immediately
-after the two lines about what was lost. Set the three lines from
-“Ozymandias” beneath it, followed by the requiem link to `/astounding/`.
+after the two lines about what was lost. Let the “Ozymandias” excerpt
+and inline requiem link to `/astounding/` wrap naturally in the caption.
 Keep “Spread Sheetmusic” to the video and its note. The web encode at
 `site/img/astounding.mp4` comes from Root's `img/astounding.mp4`. Keep the
 audio track and fit the MP4 under Cloudflare's 25 MiB static asset limit.
