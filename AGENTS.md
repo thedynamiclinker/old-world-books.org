@@ -7,9 +7,10 @@ first joke in that order. The Enuma Elish feature links to
 `https://old-world-code.org/#rubberhose` for the poem's appearance in code.
 
 Keep the full Hello World preface readable as HTML at `/hello-world/`. Its
-source is `old-world-books/gilgamesh`'s `source/gilgamesh/gilgamesh/preface.tex`
-from “Hello World” through “Here's the book.” Its figures come from the
-sibling `preface/images/` directory and retain their source order. Keep the
+source is `old-world-books/gilgamesh`'s `source/gilgamesh/gilgamesh/preface.tex`.
+The web version ends with the new-world invitation to The Dynamic Linker.
+The figures come from the sibling `preface/images/` directory and retain
+their source order. Keep the
 printed pages available below the web text and the School link next to the
 original `munus` figure. `reading-links.js` forwards the homepage's three
 old reading anchors to the corresponding places in the preface.
