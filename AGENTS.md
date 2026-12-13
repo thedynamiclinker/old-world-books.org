@@ -2,20 +2,19 @@
 
 Feature the reading editions and their source. Use the books themselves for
 previews. Keep a download or build link beside each featured book.
-Feature Hello World, Gilgamesh, and Enuma Elish in that order on the homepage.
-Link the Hello World banner straight to `/hello-world/#sumerian-dog-joke`.
-Use the same banner layout for Gilgamesh and Enuma Elish, with the full
-cover beside the title and subtitle. Each banner links to its reading
-edition. The Enuma Elish feature links to `https://old-world-code.org/#rubberhose`
-for the poem's appearance in code.
+Lead the homepage with Gilgamesh and Enuma Elish. Put “Our species' first
+joke” after the book catalog at the bottom of the main content and link it
+straight to `/hello-world/#sumerian-dog-joke`. Use the same banner layout
+with the full cover or page beside the title. Each book banner links to its
+reading edition. The Enuma Elish feature links to
+`https://old-world-code.org/#rubberhose` for the poem's appearance in code.
 
 Keep the full Hello World preface readable as HTML at `/hello-world/`. Its
 source is `old-world-books/gilgamesh`'s `source/gilgamesh/gilgamesh/preface.tex`.
 The web version ends with the new-world invitation to The Dynamic Linker.
 The figures come from the sibling `preface/images/` directory and retain
 their source order. Keep the printed pages available below the web text
-and the School link next to the original `munus` figure. Link “Not
-surprising” in the homepage joke to that figure. `reading-links.js`
+and the School link next to the original `munus` figure. `reading-links.js`
 forwards the homepage's three old reading anchors to the corresponding
 places in the preface.
 
