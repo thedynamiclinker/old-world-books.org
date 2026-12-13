@@ -5,6 +5,14 @@ previews. Keep a download or build link beside each featured book.
 Keep the Gilgamesh previews with its feature. The Enuma Elish feature links
 to `https://old-world-code.org/#rubberhose` for the poem's appearance in code.
 
+Keep Hello World readable as HTML at `#hello-world`. Its opening follows
+`old-world-books/gilgamesh`'s `source/gilgamesh/gilgamesh/preface.tex`
+through “Humans were hilarious, even back then.” The four figures come
+from the sibling `preface/images/` directory and retain their source order.
+The dog joke is a separate excerpt from later in the same preface. Keep the
+printed pages available below the web text and the School link next to
+the original `munus` figure.
+
 The Gilgamesh previews come from the reading edition at
 `old-world-books/gilgamesh/editions/gilgamesh.pdf`. The cover is PDF page 1,
 Hello World is page 6, the Sumerian dog joke is page 9, and Tablet I begins

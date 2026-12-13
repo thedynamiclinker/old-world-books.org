@@ -48,11 +48,24 @@ h3 { font-size: clamp(1.65rem, 2.55vw, 2.7rem); }
 .primary:hover { background: #55301a; text-decoration: underline; }
 .primary:focus-visible { outline-color: var(--accent); }
 .inside { padding-block: clamp(1.2rem, 4vw, 3rem); border-block: 1px solid #75412455; }
-.inside-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: start; gap: 1rem 2.5rem; margin-bottom: 1.5rem; }
-blockquote { margin: 0; font-size: clamp(1.04rem, 2vw, 1.3rem); }
+.reading { max-width: 43rem; margin-inline: auto; font-size: clamp(1.06rem, 1.6vw, 1.25rem); line-height: 1.65; }
+.reading h2 { margin-bottom: 1.2rem; }
+.reading p + p, .reading h3 + p { margin-top: .58em; }
+.reading figure { margin-block: clamp(1.2rem, 4vw, 2rem); }
+.reading figure a { display: block; }
+.reading figure img { width: 100%; }
+.reading-inset { max-width: 27rem; margin-inline: auto; }
+.reading-aside { margin-block: 1.75rem; font-size: .9em; }
+.dog-joke { padding-block-start: 1.5rem; border-top: 1px solid #75412455; }
+.dog-joke blockquote { margin: 1rem 0; padding-inline-start: 1rem; border-inline-start: 2px solid var(--accent); }
+.print-edition { margin-top: clamp(1.5rem, 4vw, 2.6rem); padding-top: 1rem; border-top: 1px solid #75412455; }
+.print-edition summary { width: fit-content; cursor: pointer; color: var(--accent); text-underline-offset: .2em; }
+.print-edition summary:hover { text-decoration: underline; }
 .leaves { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.8rem, 3vw, 2rem); }
+.print-edition .leaves { margin-top: 1rem; }
 .leaves a { display: block; border: 1px solid #75412455; }
 .leaves img { width: 100%; }
+.image-credits { padding-inline-start: 1.2rem; margin: 1.1rem 0 0; font-size: .85rem; }
 .collection { padding-top: clamp(1.2rem, 4vw, 3rem); border-top: 1px solid #75412455; }
 .edition { display: grid; grid-template-columns: clamp(4rem, 10vw, 7.5rem) minmax(0, 1fr); align-items: center; gap: 1rem; max-width: 34rem; margin-block: 1.5rem 2rem; }
 .edition p { margin-block: .4rem .6rem; }
