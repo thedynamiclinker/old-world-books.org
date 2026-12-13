@@ -2,16 +2,22 @@
 
 Feature the reading editions and their source. Use the books themselves for
 previews. Keep a download or build link beside each featured book.
-Keep the Gilgamesh previews with its feature. The Enuma Elish feature links
-to `https://old-world-code.org/#rubberhose` for the poem's appearance in code.
+Keep the homepage brief, with the first book, first creation story, and
+first joke in that order. The Enuma Elish feature links to
+`https://old-world-code.org/#rubberhose` for the poem's appearance in code.
 
-Keep Hello World readable as HTML at `#hello-world`. Its opening follows
-`old-world-books/gilgamesh`'s `source/gilgamesh/gilgamesh/preface.tex`
-through “Humans were hilarious, even back then.” The four figures come
-from the sibling `preface/images/` directory and retain their source order.
-The dog joke is a separate excerpt from later in the same preface. Keep the
-printed pages available below the web text and the School link next to
-the original `munus` figure.
+Keep the full Hello World preface readable as HTML at `/hello-world/`. Its
+source is `old-world-books/gilgamesh`'s `source/gilgamesh/gilgamesh/preface.tex`
+from “Hello World” through “Here's the book.” Its figures come from the
+sibling `preface/images/` directory and retain their source order. Keep the
+printed pages available below the web text and the School link next to the
+original `munus` figure. `reading-links.js` forwards the homepage's three
+old reading anchors to the corresponding places in the preface.
+
+`/editions/` explains Logos Demos and The Old Books. The paired English
+and Paleo-Hebrew quote follows the creation passage in Genesis 2:7 as set
+in `the-book-of-we/we-the-nameless`'s `01-genesis/02.tex`. Keep it as text and
+use the same Babel Phoenician font with its license.
 
 The Gilgamesh previews come from the reading edition at
 `old-world-books/gilgamesh/editions/gilgamesh.pdf`. The cover is PDF page 1,

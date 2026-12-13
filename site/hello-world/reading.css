@@ -1,0 +1,33 @@
+.reading-header {
+  margin-block: clamp(2rem, 6vw, 4.5rem) 2rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid #75412455;
+}
+
+.reading-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem 1.25rem;
+  margin-top: .9rem;
+  font-size: .82em;
+  color: var(--accent);
+}
+
+.reading [id], .print-edition[id] { scroll-margin-top: 1rem; }
+.reading .reading-object { max-width: min(16rem, 75%); margin-inline: auto; }
+.reading .dog-joke { margin-top: 2rem; }
+
+.reading blockquote { margin: 0; }
+.reading .story-quote, .reading .human-quote {
+  margin-block: 1.35rem;
+  padding-inline-start: 1rem;
+  border-inline-start: 2px solid var(--accent);
+}
+
+.reading .human-quote {
+  padding: .9rem 1rem;
+  background: color-mix(in srgb, var(--accent) 7%, var(--page));
+  font-size: .89em;
+}
+
+.reading .human-quote figcaption { color: var(--accent); }

@@ -10,6 +10,11 @@
   font-weight: 100 1000;
   font-display: swap;
 }
+@font-face {
+  font-family: "Paleo Hebrew";
+  src: url("fonts/babel-paleo-hebrew-phoenician.ttf") format("truetype");
+  font-display: swap;
+}
 :root {
   color: #28231f;
   background-color: var(--page);
@@ -27,24 +32,18 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .masthead-inner, .site-footer { display: flex; gap: .65rem 1.3rem; flex-wrap: wrap; justify-content: space-between; align-items: center; padding-block: .95rem; }
 .masthead a { font-size: .9rem; }
 .lead { padding-block: clamp(2.5rem, 6vw, 5.5rem) clamp(1.25rem, 3vw, 2.25rem); border-bottom: 1px solid #75412455; }
-.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(9rem, 16rem); align-items: center; gap: clamp(1.5rem, 6vw, 6rem); padding-block: clamp(1.5rem, 4vw, 3.5rem); }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(5rem, 10rem); align-items: center; gap: clamp(1.1rem, 5vw, 4rem); padding-block: clamp(1.4rem, 3.5vw, 2.8rem); }
+.hero + .hero { border-top: 1px solid #75412455; }
 .cover { display: block; max-width: 100%; justify-self: center; }
-.cover img, .edition img { box-shadow: .3rem .55rem 1rem #3d281329; }
+.cover img { box-shadow: .3rem .55rem 1rem #3d281329; }
 h1, h2, h3, p, figure { margin: 0; }
 h1, h2, h3 { font: 400 1.65rem/1.02 "Instrument Serif", Georgia, serif; }
 h1 { font-size: clamp(3.75rem, 9vw, 8rem); letter-spacing: -.03em; text-wrap: balance; }
 h2 { font-size: clamp(2.2rem, 4.5vw, 4rem); }
 h3 { font-size: clamp(1.65rem, 2.55vw, 2.7rem); }
 .intro { max-width: 52ch; margin-top: 1.2rem; font-size: clamp(1.03rem, 1.7vw, 1.3rem); }
-.project-list { padding: 0; margin: 1.1rem 0 0; list-style: none; border-top: 2px solid var(--accent); }
-.project-list li { border-bottom: 1px solid color-mix(in srgb, var(--accent) 35%, var(--page)); }
-.project-list article, .project-list a { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); align-items: baseline; gap: .65rem 1.5rem; padding: 1.2rem .25rem; }
-.project-list a { text-decoration: none; }
-.project-list a:hover { background: color-mix(in srgb, var(--accent) 8%, var(--page)); }
-.project-list a h3 { text-decoration: underline; text-underline-offset: .16em; text-decoration-thickness: 1px; }
-.project-list p { max-width: 50ch; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.15rem; margin-top: 1.4rem; }
-.primary { padding: .65rem 1rem; background: var(--accent); color: #fff; text-decoration: none; }
+.primary { display: inline-block; padding: .65rem 1rem; background: var(--accent); color: #fff; text-decoration: none; }
 .primary:hover { background: #55301a; text-decoration: underline; }
 .primary:focus-visible { outline-color: var(--accent); }
 .inside { padding-block: clamp(1.2rem, 4vw, 3rem); border-block: 1px solid #75412455; }
@@ -66,15 +65,34 @@ h3 { font-size: clamp(1.65rem, 2.55vw, 2.7rem); }
 .leaves a { display: block; border: 1px solid #75412455; }
 .leaves img { width: 100%; }
 .image-credits { padding-inline-start: 1.2rem; margin: 1.1rem 0 0; font-size: .85rem; }
-.collection { padding-top: clamp(1.2rem, 4vw, 3rem); border-top: 1px solid #75412455; }
-.edition { display: grid; grid-template-columns: clamp(4rem, 10vw, 7.5rem) minmax(0, 1fr); align-items: center; gap: 1rem; max-width: 34rem; margin-block: 1.5rem 2rem; }
-.edition p { margin-block: .4rem .6rem; }
+.book-links { border-top: 1px solid #75412455; padding-top: clamp(1.2rem, 4vw, 2rem); }
+.catalog-links { display: flex; flex-wrap: wrap; gap: .5rem 1.1rem; margin: 1.2rem 0 0; padding: 0; list-style: none; }
+.edition-guide { max-width: 49rem; margin-inline: auto; }
+.edition-guide h1 { font-size: clamp(3.25rem, 8vw, 6.5rem); }
+.series, .greek-note, .endnotes { padding-block: clamp(1.5rem, 4vw, 2.4rem); border-bottom: 1px solid #75412455; }
+.edition-guide h2 { margin-bottom: .8rem; }
+.edition-guide p + p { margin-top: .75rem; }
+.parallel-text {
+  margin-top: 1.65rem;
+  border-block: 1px solid #75412455;
+  color: #23462d;
+}
+.parallel-text figcaption { margin: 0; padding: .6rem 0; color: #28231f; border-bottom: 1px solid #75412455; }
+.parallel-columns { width: 100%; table-layout: fixed; border-collapse: collapse; }
+.parallel-columns :is(th, td) { padding: .25rem clamp(.4rem, 2vw, 1.15rem); vertical-align: top; }
+.parallel-columns :is(th, td) + :is(th, td) { border-inline-start: 1px solid #75412455; }
+.parallel-columns th { padding-top: .75rem; text-align: start; color: #754124; font-size: .76rem; font-weight: 500; }
+.parallel-columns th:last-child { text-align: end; }
+.parallel-columns tr:last-child td { padding-bottom: .75rem; }
+.paleo { font: 400 clamp(.95rem, 3.3vw, 1.5rem)/1.4 "Paleo Hebrew", "Noto Sans Phoenician", serif; overflow-wrap: anywhere; }
+.greek-note h2, .endnotes h2 { font-size: clamp(1.85rem, 3.4vw, 2.75rem); }
+.endnotes ol { margin: 0; padding-inline-start: 1.35rem; }
+.endnotes li + li { margin-top: .85rem; }
+.endnotes li:target { outline: 1px solid #75412455; outline-offset: .35rem; }
 figcaption { margin-top: .5rem; font-size: .89rem; }
 .site-footer { margin-top: clamp(2rem, 5vw, 4rem); border-top: 1px solid var(--accent); color: var(--accent); }
 @media (max-width: 34rem) {
-  .hero { grid-template-columns: minmax(0, 1fr); gap: 1.15rem; }
-  .cover { width: min(70%, 13rem); justify-self: start; }
+  .hero { grid-template-columns: minmax(0, 1fr) clamp(3.65rem, 18vw, 6rem); align-items: start; gap: .8rem; }
   .leaves { grid-template-columns: minmax(0, 1fr); }
   .leaves figure { max-width: 24rem; }
-  .project-list article, .project-list a { grid-template-columns: minmax(0, 1fr); }
 }
