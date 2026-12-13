@@ -82,8 +82,7 @@ h3 { font-size: clamp(1.65rem, 2.55vw, 2.7rem); }
   text-wrap: balance;
 }
 .context-opening p { margin-top: .45rem; }
-.context-label, .context-reading-link { color: var(--accent); font-size: .88rem; }
-.context-label { margin-bottom: .4rem; font-weight: 650; }
+.context-label { margin-bottom: .4rem; color: var(--accent); font-size: .88rem; font-weight: 650; }
 .joke-preview {
   display: grid;
   grid-template-columns: clamp(2.7rem, 7vw, 4.5rem) minmax(0, 1fr) auto;
@@ -101,7 +100,6 @@ h3 { font-size: clamp(1.65rem, 2.55vw, 2.7rem); }
 .joke-preview strong { display: block; margin-bottom: .15rem; font-size: clamp(.94rem, 1.4vw, 1.04rem); }
 .joke-preview:hover { background: #f0dfcc; }
 .joke-preview:hover strong { text-decoration: underline; }
-.context-reading-link { display: inline-block; margin-top: .55rem; }
 @media (max-width: 42rem) {
   .context-tile { grid-template-columns: 1fr; }
 }

@@ -12,10 +12,9 @@ Open with a quiet “Why care about such old stuff?” tile before the
 Gilgamesh and Enuma Elish features. Answer “Good question.” Use “A bit of
 context” above the compact Sumerian dog joke link. In the link put
 “Humans have always been the same.” above “Example: Our Species’ First
-Joke.” Keep a separate link to the top of Hello World. Use its tavern
-illustration from
-`assets/hello-world/sumerian-dog-joke-16.jpg`. The joke bar links straight
-to `/hello-world/#sumerian-dog-joke`. Keep the Gilgamesh and Enuma Elish
+Joke.” Use the tavern illustration from
+`assets/hello-world/sumerian-dog-joke-16.jpg`. Link the card to the start
+of Hello World at `/hello-world/`. Keep the Gilgamesh and Enuma Elish
 banners larger and link both to their reading editions.
 The Enuma Elish feature links to
 `https://old-world-code.org/#rubberhose` for the poem's appearance in code.
