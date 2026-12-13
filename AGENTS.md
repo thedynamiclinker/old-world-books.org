@@ -1,5 +1,11 @@
 # Old World Books
 
+Use the same organization mark as the hub and the Old World gateway.
+The homepage masthead serves a local copy at
+`site/assets/organization-mark.png`. Sync it from
+`thedynamiclinker.com/site/assets/organizations/old-world-books.png`
+when the mark changes.
+
 Feature the reading editions and their source. Use the books themselves for
 previews. Keep a download or build link beside each featured book.
 Open with a quiet “Why care about such old stuff?” tile before the

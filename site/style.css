@@ -37,6 +37,18 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .masthead { color: white; background: var(--accent); }
 .masthead-inner, .site-footer { display: flex; gap: .65rem 1.3rem; flex-wrap: wrap; justify-content: space-between; align-items: center; padding-block: .95rem; }
 .masthead a { font-size: .9rem; }
+.brand-nav {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  padding-block: .7rem;
+}
+.brand-nav a:last-child { justify-self: end; text-align: end; }
+.organization-name { display: flex; align-items: center; gap: .8rem; line-height: 1.16; }
+.organization-mark { width: clamp(3.5rem, 6.5vw, 5.25rem); flex: none; border-radius: .18rem; }
+@media (max-width: 37rem) {
+  .brand-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .organization-name { grid-column: 1 / -1; grid-row: 1; }
+}
 .lead { padding-block: clamp(2.5rem, 6vw, 5.5rem) clamp(1.25rem, 3vw, 2.25rem); border-bottom: 1px solid #75412455; }
 .hero { padding-block: clamp(1.4rem, 3.5vw, 2.8rem); }
 .hero + .hero { border-top: 1px solid #75412455; }
