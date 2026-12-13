@@ -3,7 +3,9 @@
 Feature the reading editions and their source. Use the books themselves for
 previews. Keep a download or build link beside each featured book.
 Lead the homepage with Gilgamesh and Enuma Elish. Put “Our species' first
-joke” after the book catalog at the bottom of the main content and link it
+book,” “Our species' first creation story,” and “Our species' first joke” in
+the large banner headings. Use Gilgamesh, Enuma Elish, and Hello World as
+the smaller titles below them. Put the joke after the book catalog at the bottom of the main content and link it
 straight to `/hello-world/#sumerian-dog-joke`. Use the same banner layout
 with the full cover or page beside the title. Each book banner links to its
 reading edition. The Enuma Elish feature links to
