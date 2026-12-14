@@ -22,6 +22,8 @@ List the geographic collections in the catalog below the features.
 
 Keep the full Hello World preface readable as HTML at `/hello-world/`. Its
 source is `old-world-books/gilgamesh`'s `source/gilgamesh/gilgamesh/preface.tex`.
+Style the “The Sumerian dog joke” jump link under the title like the
+surrounding text.
 The web version ends with the new-world invitation to The Dynamic Linker.
 The figures come from the sibling `preface/images/` directory and retain
 their source order. Restore the visually driven dog-joke screenshots

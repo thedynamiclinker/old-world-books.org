@@ -10,7 +10,11 @@
   gap: .4rem 1.25rem;
   margin-top: .9rem;
   font-size: .82em;
-  color: var(--root-accent);
+}
+
+.reading-header nav a {
+  color: inherit;
+  text-decoration: none;
 }
 
 .reading [id], .leaves[id] { scroll-margin-top: 1rem; }
