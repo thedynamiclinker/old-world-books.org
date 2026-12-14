@@ -1,12 +1,14 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-root-theme>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Hello World, the opening of the Logos Demos edition of Gilgamesh.">
   <link rel="icon" href="../mark.png" type="image/png">
-  <link rel="stylesheet" href="../style.css">
-  <link rel="stylesheet" href="reading.css?v=requiem-caption">
+  <script src="/assets/root-theme/theme.js?v=1"></script>
+  <link rel="stylesheet" href="/assets/root-theme/theme.css?v=1">
+  <link rel="stylesheet" href="../style.css?v=root-theme-1">
+  <link rel="stylesheet" href="reading.css?v=root-theme-1">
   <title>Hello World · Old World Books</title>
 </head>
 <body>
@@ -15,6 +17,7 @@
     <nav class="shell masthead-inner" aria-label="Main">
       <a href="../">Old World Books</a>
       <a href="../#gilgamesh">Gilgamesh</a>
+      <button class="appearance-toggle" id="appearance-toggle" type="button" hidden></button>
     </nav>
   </header>
   <main class="shell" id="main">

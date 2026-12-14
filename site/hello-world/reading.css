@@ -1,7 +1,7 @@
 .reading-header {
   margin-block: clamp(2rem, 6vw, 4.5rem) 2rem;
   padding-bottom: 1.25rem;
-  border-bottom: 1px solid #75412455;
+  border-bottom: 1px solid var(--root-rule);
 }
 
 .reading-header nav {
@@ -10,29 +10,29 @@
   gap: .4rem 1.25rem;
   margin-top: .9rem;
   font-size: .82em;
-  color: var(--accent);
+  color: var(--root-accent);
 }
 
 .reading [id], .leaves[id] { scroll-margin-top: 1rem; }
 .reading #munus { max-width: 30rem; }
 .reading .reading-object { max-width: min(16rem, 75%); margin-inline: auto; }
 .reading .dog-joke { margin-top: 2rem; }
-.reading figcaption .requiem-link { display: inline; color: var(--accent); text-decoration: none; }
+.reading figcaption .requiem-link { display: inline; color: var(--root-accent); text-decoration: none; }
 
 .reading blockquote { margin: 0; }
 .reading .story-quote, .reading .human-quote {
   margin-block: 1.35rem;
   padding-inline-start: 1rem;
-  border-inline-start: 2px solid var(--accent);
+  border-inline-start: 2px solid var(--root-accent);
 }
 
 .reading .human-quote {
   padding: .9rem 1rem;
-  background: color-mix(in srgb, var(--accent) 7%, var(--page));
+  background: var(--root-inset);
   font-size: .89em;
 }
 
-.reading .human-quote figcaption { color: var(--accent); }
+.reading .human-quote figcaption { color: var(--root-muted); }
 
 .reading .meme-transcript {
   margin-top: .5rem;
@@ -42,7 +42,7 @@
 .meme-transcript summary {
   width: fit-content;
   padding-block: .15rem;
-  color: var(--accent);
+  color: var(--root-accent);
   cursor: pointer;
 }
 
